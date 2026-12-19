@@ -118,3 +118,15 @@ python3 tests/validate_project.py
 ## Security Note
 This repository intentionally contains **zero credentials, project IDs, database passwords, or PII**. All cloud identifiers and credentials are parameterized via `.env` (gitignored).
 # Code-vipassanna-17.4
+
+---
+
+## Live Deployment & Series Links
+
+* **Live Cloud Run App (Command Center):** [https://auraretail-command-center-2cqdj5mslq-uc.a.run.app](https://auraretail-command-center-2cqdj5mslq-uc.a.run.app)
+* **All 5 Repositories:**
+  * Project 1: https://github.com/akshithkheeran2008-ctrl/Code-vipassanna-17.1
+  * Project 2: https://github.com/akshithkheeran2008-ctrl/Code-vipassanna-17.2
+  * Project 3: https://github.com/akshithkheeran2008-ctrl/Code-vipassanna-17.3
+  * Project 4: https://github.com/akshithkheeran2008-ctrl/Code-vipassanna-17.4
+  * Project 5: https://github.com/akshithkheeran2008-ctrl/Code-vipassanna-17.5
